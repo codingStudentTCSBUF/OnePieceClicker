@@ -42,7 +42,10 @@
 
 
 
+.character_description {
+    color:white
 
+}
 
 
 .gumgum {
@@ -53,6 +56,21 @@
     opacity: 50;
 }
 
+
+.desc{
+    display: flex;
+}
+
+.desc_con{
+    background-color: goldenrod;
+    max-width: 300px;
+    padding: 10px;
+    border: solid 3px rgb(161, 39, 39);
+}
+
+.hero-section{ 
+    padding-top: 100px;
+}
 
 
 @keyframes click {
